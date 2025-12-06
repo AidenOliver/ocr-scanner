@@ -1,0 +1,14 @@
+{
+  // Use the project's virtual environment as the workspace interpreter.
+  // Newer VS Code uses `python.defaultInterpreterPath` to set the interpreter.
+  "python.defaultInterpreterPath": "/home/gil/apps/ai/ocr/venv/bin/python",
+
+  // Help Pylance find packages installed inside the venv.
+  "python.analysis.extraPaths": [
+    "/home/gil/apps/ai/ocr/venv/lib/python3.13/site-packages"
+  ],
+
+  // Enable Pylance type checking features (optional) and use workspace settings.
+  "python.analysis.typeCheckingMode": "basic",
+  "python.analysis.useLibraryCodeForTypes": true
+}
