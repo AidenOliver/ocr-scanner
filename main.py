@@ -12,6 +12,10 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:3000",   # Next.js dev
+        "http://localhost:3001",   # Next.js dev (alternate)
+        "http://localhost:5173",   # Vite dev
+        "http://localhost:8000",   # Python/other services
+        "http://localhost:8080",   # Common dev port
         # "https://yourdomain.com",  # add prod domains here
     ],
     allow_credentials=True,

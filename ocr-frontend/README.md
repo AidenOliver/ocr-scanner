@@ -2,7 +2,36 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
-First, run the development server:
+## Getting Started
+
+### Prerequisites
+
+- Node.js 18 or newer
+- A package manager: `npm`, `yarn`, `pnpm`, or `bun`
+
+### Install
+
+1. Open a terminal and change to the frontend folder:
+
+```bash
+cd ocr-frontend
+```
+
+2. Install dependencies (choose one):
+
+```bash
+npm install
+# or
+yarn install
+# or
+pnpm install
+# or
+bun install
+```
+
+### Run locally (development)
+
+Start the development server:
 
 ```bash
 npm run dev
@@ -14,11 +43,21 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser to view the app. Edit `app/page.tsx` to see live updates.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build for production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+# then
+npm run start
+```
+
+Use the equivalent `yarn`, `pnpm`, or `bun` commands if you prefer those package managers.
+
+### Environment
+
+This project does not require any special environment variables by default. If you add any, document them here and create a `.env.local` file in the project root (not committed to git).
 
 ## Learn More
 
