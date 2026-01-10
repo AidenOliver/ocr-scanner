@@ -7,13 +7,19 @@
 
 ### Install
 
-1. Open a terminal and change to the frontend folder:
+1. Clone the repository
+
+```bash
+git clone https://github.com/AidenOliver/ocr-scanner.git
+```
+
+2. Change to the frontend folder:
 
 ```bash
 cd ocr-frontend
 ```
 
-2. Install dependencies (choose one):
+3. Install dependencies (choose one):
 
 ```bash
 npm install
